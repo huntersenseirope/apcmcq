@@ -1,0 +1,9 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+.gradle/
+build/
+app/build/
+app/.cxx/
+local.properties
+# ROMs et code dérivé des ROMs : ne jamais publier
+app/src/main/assets/
+app/src/main/jniLibs/
